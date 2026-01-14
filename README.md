@@ -1,7 +1,38 @@
-# Welcome to your Expo app 👋
+# 📅 Booking Hub App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A technical assessment project built with **React Native (Expo)** and **TypeScript**. This app allows users to manage service bookings with local data persistence.
 
+## 🚀 Project Overview
+
+This app satisfies the requirements for the React Native Developer assessment[cite: 1]. It features a booking management system that allows for creating, viewing, and deleting service appointments using native mobile workflows.
+
+---
+
+## ✨ Required Features
+
+* **Booking Form:** * Name input (Text).
+    * Date picker for selection.
+    * Service dropdown with 3 options.
+* **Validation:** All fields are strictly required using **Yup/Zod** for schema validation and error messaging.
+* **Data Persistence:** Bookings are saved to and loaded from `AsyncStorage`.
+* **Bookings List:** * Rendered using a high-performance `FlatList`.
+    * Displays name, formatted date, and service type.
+    * Includes a delete functionality that updates both UI and storage.
+***TypeScript:** Type-safe data structures, props, and state (no `any` types used).
+
+---
+
+## 🛠 Dependencies Used
+* **Expo SDK** (Framework) 
+* **TypeScript** (Language) 
+* **Expo Router** (File-based Routing)
+* **AsyncStorage** (Local Data Persistence) 
+* **Zod / Yup** (Form Validation)
+* **React Hook Form** (Form Management)
+
+
+
+---
 ## Get started
 
 1. Install dependencies
@@ -14,6 +45,25 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
 
    ```bash
    npx expo start
+   ```
+
+
+
+## Since this project may require native configuration, use Expo Prebuild to generate the ios and android directories:
+ ```bash
+   npx expo prebuild
+   ```
+
+## Run on Android:
+
+ ```bash
+   npx expo run:android
+   ```
+
+## Run on Ios:
+
+ ```bash
+   npx expo run:ios
    ```
 
 In the output, you'll find options to open the app in a
